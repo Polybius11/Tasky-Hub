@@ -1,7 +1,1 @@
-{
- "version": "0.1.0",
- "url": "https://github.com/Polybius11/Tasky-Hub/releases/download/v0.1.0/Tasky-Hub-Setup-0.1.0.exe",
- "sha256": "1751f26cc91a3fed66ef53f5bc786c3d14fc1f4e6252b9ee2b3977c9d5d7dabf",
- "size": 97025774,
- "notes": "First release of Tasky Hub."
-}
+{"version":"0.1.1","url":"https://github.com/Polybius11/Tasky-Hub/releases/download/v0.1.1/Tasky-Hub-Setup-0.1.1.exe","sha256":"0c872d86c1599414b964c78c734bf20109606b839fd9a441c5d8e4812265b424","size":97060009,"notes":"Diagnostic reports: phones send the report they read at each Eclypse check; open it in the Diagnostic Reader (new button in the top bar), save the web page or the .svdo."}
